@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;400;500;600;800&family=VT323&display=swap');
+
+body {
+  margin: 0;
+  font-family: "Poppins";
+  background: #f7f7f7;
+}
+
+.container{
+  columns: 300px;
+}
+
+img {
+  width: 100%;
+  margin-bottom: 1em;
+}

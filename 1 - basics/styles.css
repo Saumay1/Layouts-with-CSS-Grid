@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;400;500;600;800&family=VT323&display=swap');
+
+body {
+  margin: 30px;
+  font-family: "Poppins";
+}
+
+.container{
+  background: antiquewhite;
+  grid-template-columns: repeat(3, 1fr);
+  border: black solid 1px;
+  height: 500px;
+  padding: 20px;
+  max-width: 900px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: 60px 200px auto;
+  grid-gap: 10px;
+}
+
+.container > div {
+  text-align: center;
+  border-radius: 10px;
+  padding: 20px;
+  
+}
+
+.container > div:nth-child(1){
+  background-color: pink ;
+  grid-column: span 4;
+}
+
+.container > div:nth-child(2){
+  background-color: skyblue;
+  grid-row: span 3;
+}
+
+.container > div:nth-child(3){
+  background-color: rgb(234, 234, 33) ;
+  grid-column: span 3;
+}
+
+.container > div:nth-child(4){
+  background-color: orange;
+  grid-column: span 2;
+  
+}
+
+.container > div:nth-child(5){
+  background-color: lightseagreen;
+  grid-row: span 2;
+}
+
+.container > div:nth-child(6){
+  background-color: violet  ;
+  grid-column: span 2;;
+}
